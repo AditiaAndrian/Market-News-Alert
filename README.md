@@ -92,7 +92,7 @@ The application provides separate commands for production and development enviro
 **Production:**
 
 ```bash
-npm run start
+npm  install
 ```
 
 **Development:**
