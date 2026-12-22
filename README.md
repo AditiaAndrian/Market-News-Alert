@@ -1,4 +1,4 @@
-# Market News Alert
+# Market News Alert 
 
 **Automated Financial News Aggregation and Discord Notification System**
 
@@ -75,10 +75,10 @@ Create a `.env` file in the project root directory.
 Add the following configuration:
 
 ```env
-NEWS_API_KEY=your_newsapi_key
-DISCORD_TOKEN=your_discord_bot_token
-CHANNEL_ID=your_discord_channel_id
-GEMINI_API_KEY=your_gemini_api_key
+NEWS_API_KEY= YOUR APIKEY
+DISCORD_TOKEN= YOUR DISCORD TOKEN
+CHANNEL_ID= YOUR DISCORD CHANNEL ID
+GEMINI_API_KEY= YOUR APIKEY
 ```
 
 Replace each placeholder with the corresponding credentials.
